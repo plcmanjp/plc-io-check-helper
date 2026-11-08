@@ -75,7 +75,7 @@ The following articles are in Korean:
 - [GX Works CSV device registration guide](https://plcman.tistory.com/238)
 - [Web engineering tools guide](https://plcman.tistory.com/255)
 
-[Report a problem or suggest a feature](https://github.com/plcmanjp/plc-io-check-helper/issues/new/choose) | [Privacy policy (Korean and English)](https://plcmanjp.github.io/plc-io-check-helper/privacy/)
+[Report a problem or suggest a feature](https://github.com/plcmanjp/plc-io-check-helper/issues/new/choose) | [Privacy policy (Korean and English)](https://plcmanjp.github.io/plc-io-check-helper/privacy/) | [Terms of service (Korean and English)](https://plcmanjp.github.io/plc-io-check-helper/terms/)
 
 For a bug report, include the app version, Android version, PLC model and steps to reproduce. Issues are public: please do not post customer information, real equipment IP addresses or private project files.
 

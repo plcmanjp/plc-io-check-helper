@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://plcmanjp.github.io/plc-io-check-helper/terms/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>이용약관 / Terms of Service: PLC Field Notebook</title>
+<style>
+  :root {
+    --fg: #1c1e21;
+    --muted: #5f6368;
+    --border: #e2e5e9;
+    --accent: #2563eb;
+    --bg-code: #f4f5f7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", Roboto, Arial, sans-serif;
+    color: var(--fg);
+    line-height: 1.7;
+    background: #ffffff;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header {
+    padding: 32px 0 16px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 24px;
+  }
+  h1 { font-size: 1.5rem; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 0.9rem; }
+  .lang-nav { margin-top: 16px; font-size: 0.95rem; }
+  .lang-nav a.lang-btn {
+    display: inline-block;
+    padding: 5px 16px;
+    margin-right: 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .lang-nav a.lang-btn:hover { border-color: var(--accent); }
+  .lang-nav a.lang-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  /* JS 활성 시에만 단일 언어 표시 (미활성 시 양어 병기 폴백) */
+  body.js-lang-ko #en, body.js-lang-ko hr.divider { display: none; }
+  body.js-lang-en #ko, body.js-lang-en hr.divider { display: none; }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 40px;
+    padding-top: 4px;
+    border-top: 1px solid var(--border);
+  }
+  section.lang-block > h2:first-of-type { border-top: none; margin-top: 8px; }
+  code {
+    font-family: "Consolas", "SFMono-Regular", Menlo, monospace;
+    background: var(--bg-code);
+    border-radius: 4px;
+    font-size: 0.9em;
+    padding: 1px 5px;
+    word-break: break-all;
+  }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .footer-note {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  hr.divider {
+    margin: 48px 0;
+    border: none;
+    border-top: 2px dashed var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>이용약관 / Terms of Service</h1>
+  <div class="meta">PLC Field Notebook: MELSEC I/O / 개발자: PLCManJP<br>시행일: 2026년 11월 8일(최초 공개일)<br>Effective date: 2026-11-08 (date first published)</div>
+  <div class="lang-nav">
+    <a href="#ko" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</a><a href="#en" class="lang-btn" data-lang="en" aria-pressed="false">English</a>
+  </div>
+</header>
+
+<section class="lang-block" id="ko">
+<h2>1. 적용 범위와 제공자</h2>
+<p>이 약관은 PLCManJP가 제공하는 PLC Field Notebook: MELSEC I/O의 사용 조건을 설명합니다. 대상 Android 앱의 패키지는 <code>com.plciocheck.iocheck</code>입니다. 개발자의 공개 지원 정보는 <a href="https://play.google.com/store/apps/details?id=com.plciocheck.iocheck">Google Play 상세 페이지</a>에서 확인하세요.</p>
+<p>개인정보와 광고 관련 데이터 처리는 별도의 <a href="https://plcmanjp.github.io/plc-io-check-helper/privacy/#ko">개인정보처리방침</a>을 따릅니다. 이 약관으로 개인정보 동의를 대신하지 않습니다.</p>
+
+<h2>2. 기능과 지원 범위</h2>
+<p>앱은 지원되는 MELSEC PLC의 읽기 전용 조회와 모니터링, IO 점검, 로그와 HMI, 프로젝트 저장 및 공유, 계산과 오프라인 자료 검색을 제공합니다. 사용자가 지정한 주소에 MC Protocol/SLMP 이더넷으로 연결하며 설정에서 선택한 TCP 또는 UDP를 사용합니다. 계산기와 오프라인 자료는 PLC 연결 없이 사용할 수 있습니다.</p>
+<p>연결 지원은 Q와 iQ-R 및 검증된 FX5U 구성에 한정됩니다. 오프라인 자료의 기종 수록은 해당 기종의 실제 연결 지원을 의미하지 않습니다. GX Works에서 디바이스와 코멘트를 가져오는 기능은 앱에서 안내한 CSV, GX Works2 및 지원 범위의 FX5U GX Works3 파일에 한정되며 암호가 있거나 보호된 파일은 지원하지 않습니다. 앱이 내보낸 .plc 프로젝트 파일의 불러오기는 별도로 제공합니다. 자세한 지원 조건은 앱과 스토어의 현재 안내를 확인하세요.</p>
+
+<h2>3. 안전한 사용</h2>
+<p>앱은 PLC 값 쓰기, RUN, STOP 또는 설비 제어를 수행하지 않습니다. 비상정지, 안전 회로 또는 인터록을 대신하지 않습니다. 접근 권한이 있는 설비와 네트워크에만 연결하고 현장의 안전 절차를 따르세요.</p>
+<p>통신이 실패하거나 값이 늦게 표시되거나 기종을 확인하지 못한 경우 마지막 표시 값을 현재의 정상 값으로 판단하지 마세요. 설정, 배선, 기종과 네트워크 조건에 따라 결과가 달라질 수 있습니다. 앱의 계산 및 점검 결과만으로 안전 여부를 확정하지 말고 적합한 계측과 설비 절차로 확인하세요.</p>
+
+<h2>4. 광고와 토큰</h2>
+<p>기본 모니터링, IO 점검, HMI, 로그 기록과 열람, 계산 도구와 오프라인 자료 이용, .plc 프로젝트 저장과 불러오기는 무료입니다. LOG CSV 파일 저장, IO 점검 결과 파일(CSV 또는 근거 ZIP) 저장, 디바이스 신규 등록 또는 코멘트 갱신이 1건 이상 있는 GX Works 가져오기, 하단 배너 12시간 숨김은 성공 작업 1회당 토큰 1개를 사용합니다. 파일 선택, 파싱, 미리보기, 검증, 취소와 실패에는 토큰을 사용하지 않습니다. GX Works 가져오기에서 디바이스 신규 등록과 코멘트 갱신이 모두 0건인 경우에도 토큰을 사용하지 않습니다.</p>
+<p>토큰은 사용자가 선택한 보상형 광고의 보상 조건을 충족했을 때 적립됩니다. 인앱결제는 제공하지 않습니다. 토큰은 같은 앱 설치에서 사용하는 비현금성 보상이며 다른 사람에게 양도하거나 현금 또는 외부 상품으로 바꿀 수 없습니다. 광고 제공 상태나 네트워크 환경에 따라 보상형 광고를 이용하지 못할 수 있으나 무료 기능은 계속 사용할 수 있습니다.</p>
+<p>앱은 Google AdMob을 사용하며 지역과 SDK 요구 상태에 따라 광고 동의 및 개인정보 옵션을 제공합니다. 관련 데이터 처리와 선택 방법은 개인정보처리방침을 확인하세요.</p>
+
+<h2>5. 로컬 자료와 파일 공유</h2>
+<p>프로젝트, PLC 주소, 코멘트와 점검 결과는 앱의 단말 내 저장소에서 관리합니다. 개발자 서버에 프로젝트를 업로드하는 기능은 제공하지 않습니다. 이는 광고 SDK의 네트워크 통신이 없다는 뜻은 아닙니다.</p>
+<p>파일 저장이나 공유에서 외부 저장소 또는 다른 앱을 선택하면 해당 공급자의 처리 조건이 적용됩니다. 프로젝트 파일은 평문 형식이므로 설비 주소나 코멘트 등 민감한 내용을 공유하기 전에 확인하세요. 앱 삭제, 단말 분실 또는 손상으로 로컬 자료가 사라질 수 있으므로 필요한 자료는 안전하게 내보내 보관하세요.</p>
+
+<h2>6. 변경과 지원</h2>
+<p>앱은 오류 수정, 호환성 또는 정책 대응을 위해 변경될 수 있습니다. 현재 기능과 지원 범위는 앱 및 스토어 안내를 확인하세요. 약관의 중요한 변경은 적용 가능한 법령에 따라 안내하며 법령이 요구하는 절차와 권리를 유지합니다. 지원 문의는 Google Play 상세 페이지의 공개 지원 경로를 이용하세요.</p>
+
+<h2>7. 소비자 권리와 상표</h2>
+<p>이 약관은 적용 가능한 법령이 보장하는 소비자 권리와 개발자의 법적 의무를 배제하지 않습니다. 법령에 따라 배제하거나 제한할 수 없는 책임을 면제하거나 제한하지 않으며, 법정 구제 수단을 포기하도록 요구하지 않습니다. 특정 국가의 전속 관할이나 일괄 손해배상 면제 조항을 두지 않습니다.</p>
+<p class="footer-note">이 앱은 Mitsubishi Electric의 공식 앱이 아니며 해당 회사와 제휴하거나 보증 또는 승인을 받지 않았습니다. Mitsubishi, MELSEC, GX Works 등의 명칭은 각 권리자의 상표이며 호환 대상을 안내하기 위해 사용합니다.</p>
+</section>
+
+<hr class="divider">
+
+<section class="lang-block" id="en">
+<h2>1. Scope and provider</h2>
+<p>These terms describe the use of PLC Field Notebook: MELSEC I/O, provided by PLCManJP. The Android package is <code>com.plciocheck.iocheck</code>. Public developer support information is available on the <a href="https://play.google.com/store/apps/details?id=com.plciocheck.iocheck">Google Play listing</a>.</p>
+<p>Personal data and advertising-related processing are described in the separate <a href="https://plcmanjp.github.io/plc-io-check-helper/privacy/#en">Privacy Policy</a>. These terms do not replace privacy consent.</p>
+
+<h2>2. Features and supported scope</h2>
+<p>The app provides read-only access to supported MELSEC PLCs, monitoring, I/O checks, logging and HMI, project saving and sharing, calculators and offline references. It connects to user-specified addresses using MC Protocol/SLMP over Ethernet with TCP or UDP, as selected in the connection settings. Calculators and offline references can be used without connecting to a PLC.</p>
+<p>Connection support is limited to Q, iQ-R and verified FX5U configurations. A model appearing in an offline reference does not establish support for connecting to that model. Importing devices and comments from GX Works is limited to the CSV, GX Works2 and supported FX5U GX Works3 files described in the app. Password-protected or otherwise protected files are not supported. Loading .plc project files exported by this app is provided separately. Check the current in-app guidance and store listing for detailed limitations.</p>
+
+<h2>3. Safe use</h2>
+<p>The app does not write PLC values, issue RUN or STOP commands, or control equipment. It does not replace emergency stops, safety circuits or interlocks. Connect only to equipment and networks you are authorized to access, and follow site safety procedures.</p>
+<p>Do not treat the last displayed value as a current valid reading when communication fails, readings are delayed or the PLC model cannot be verified. Results depend on configuration, wiring, model and network conditions. Do not establish equipment safety solely from the app's calculations or check results. Use appropriate measurements and equipment procedures to verify them.</p>
+
+<h2>4. Advertising and tokens</h2>
+<p>Basic monitoring, I/O checks, HMI, recording and viewing logs, calculators, offline references, and saving or loading .plc projects are free. Each of the following successful operations uses 1 token: saving a LOG CSV file, saving an I/O result file (CSV or evidence ZIP), importing GX Works data with at least one new device registration or comment update, or hiding the bottom banner for 12 hours. File selection, parsing, previews, validation, cancellation and failed operations do not consume tokens. GX Works imports also do not consume tokens when they register no new devices and update no comments.</p>
+<p>Tokens are awarded when the reward conditions of an optional rewarded ad are met. In-app purchases are not provided. Tokens are non-cash rewards for use within the same app installation. They cannot be transferred to another person or exchanged for money or external goods. Rewarded ads may be unavailable because of ad availability or network conditions; free features remain available.</p>
+<p>The app uses Google AdMob and provides advertising consent and privacy options according to region and SDK requirements. See the Privacy Policy for related data processing and choices.</p>
+
+<h2>5. Local data and file sharing</h2>
+<p>Projects, PLC addresses, comments and check results are managed in the app's on-device storage. The app does not provide a feature for uploading projects to a developer-operated server. This does not mean that advertising SDKs make no network connections.</p>
+<p>If you choose an external storage provider or another app when saving or sharing, that provider's processing terms apply. Project files use a plain-text format. Check for sensitive equipment addresses, comments or other information before sharing them. Uninstalling the app, losing a device or device damage can cause local data loss. Export and securely retain any data you need.</p>
+
+<h2>6. Changes and support</h2>
+<p>The app may change to address defects, compatibility or policy requirements. Check the app and store listing for current features and supported scope. Material changes to these terms will be communicated in accordance with applicable law, preserving legally required procedures and rights. Use the public support channel on the Google Play listing for assistance.</p>
+
+<h2>7. Consumer rights and trademarks</h2>
+<p>These terms do not exclude consumer rights or the developer's obligations under applicable law. They do not exclude or limit liabilities that cannot lawfully be excluded or limited, or require users to waive statutory remedies. No exclusive jurisdiction in a particular country or blanket damages waiver is imposed.</p>
+<p class="footer-note">This is not an official Mitsubishi Electric app and is not affiliated with, endorsed by or approved by that company. Mitsubishi, MELSEC, GX Works and other names are trademarks of their respective owners, used to identify compatibility.</p>
+</section>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var buttons = document.querySelectorAll(".lang-nav a.lang-btn");
+  var STORAGE_KEY = "pioch-terms-lang";
+
+  function apply(lang) {
+    document.body.classList.remove("js-lang-ko", "js-lang-en");
+    document.body.classList.add("js-lang-" + lang);
+    document.documentElement.lang = lang;
+    for (var i = 0; i < buttons.length; i++) {
+      var on = buttons[i].getAttribute("data-lang") === lang;
+      buttons[i].classList.toggle("active", on);
+      buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* private mode 등 */ }
+  }
+
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener("click", function (e) {
+      e.preventDefault();
+      var lang = this.getAttribute("data-lang");
+      apply(lang);
+      if (history.replaceState) { history.replaceState(null, "", "#" + lang); }
+    });
+  }
+
+  // 초기 언어: URL 해시 > 저장된 선택 > 브라우저 언어(ko 계열=ko, 그 외=en)
+  var initial = null;
+  if (location.hash === "#en") { initial = "en"; }
+  else if (location.hash === "#ko") { initial = "ko"; }
+  if (!initial) {
+    try { initial = localStorage.getItem(STORAGE_KEY); } catch (e) { /* ignore */ }
+  }
+  if (initial !== "ko" && initial !== "en") {
+    initial = /^ko/i.test(navigator.language || "") ? "ko" : "en";
+  }
+  apply(initial);
+})();
+</script>
+</body>
+</html>

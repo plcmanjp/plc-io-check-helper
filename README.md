@@ -74,6 +74,7 @@ Android 8.0 이상에서 사용할 수 있습니다. 최신 배포 버전과 기
 - [웹 엔지니어 도구 사용 안내](https://plcman.tistory.com/255)
 - [문제 신고 및 기능 제안](https://github.com/plcmanjp/plc-io-check-helper/issues/new/choose)
 - [개인정보처리방침](https://plcmanjp.github.io/plc-io-check-helper/privacy/)
+- [이용약관](https://plcmanjp.github.io/plc-io-check-helper/terms/)
 
 문제를 신고할 때는 앱 버전, Android 버전, PLC 기종과 재현 순서를 알려 주세요. 공개 게시판이므로 고객 정보, 실제 설비 IP 주소와 비공개 프로젝트 파일은 올리지 마세요.
 
