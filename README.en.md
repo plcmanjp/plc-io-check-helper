@@ -44,8 +44,15 @@ If the connection fails, first check that the PLC's IP address, port, TCP/UDP, f
 - **Device monitoring:** Read bit states such as X/Y/M/L/B and word values such as D/W/ZR. Display words as decimal, hexadecimal, signed, 32-bit, floating-point or string values.
 - **Projects and groups:** Organize machines with projects, hierarchical groups, search and status filters. Share projects as `.plc` files.
 - **GX Works import:** Import devices and comments from comment/ladder CSV, GX Works2 `.gxw` and supported GX Works3 FX5U `.gx3` files. Not all GX3 models or data formats are supported; unsupported projects are rejected without registration.
-- **Simple logger and HMI:** Record events by condition or interval, display values, animate movement and show elements based on bit states.
-- **11 engineering tools:** Programmer calculator, electronic gear ratio, circumference, trigonometry, analog scaling, communication codes, serial transmission time, UVW stage, Modbus RTU frame generator, ASCII table and ASCII input. Some are also available in the [web engineering tools](https://plcmanjp.github.io/engineer-tool/).
+- **Simple logger and HMI:** Log events by condition or interval. In the HMI, display values, move elements or show them based on bit states. The read-only servo axis monitor offers 10 presets for Q and iQ-R positioning modules: QD75P/D(N) with 1, 2 or 4 axes, QD77MS2/4/16 and RD77MS2/4/8/16. Select the module, head U number and axis, then tap **Fill default addresses** to populate the `Un\Gn` buffer and X input addresses. Monitor the current position, speed and near-point dog signal on one screen.
+- **17 engineering tools**
+  - Numbers and geometry: programmer calculator, circumference, trigonometry and analog scaling
+  - Servo and motion: electronic gear ratio, UVW stage, inverter conveyor speed and servo move time
+  - PLC lookup: special devices (SM/SD), servo alarms, servo buffer addresses and inverter alarms
+  - Communication and codes: communication codes, serial transmission time, Modbus RTU frame generator, ASCII table and ASCII input
+
+  The servo buffer address calculator supports QD75P/D(N) with 2 or 4 axes, QD77MS2/4/16 and RD77MS2/4/8/16. Some tools are also available as [web engineering tools](https://plcmanjp.github.io/engineer-tool/).
+
 - **Languages and themes:** Korean, English, Japanese, Simplified Chinese, Traditional Chinese and Vietnamese, with light and dark themes.
 
 ## PLC connections and protocols
