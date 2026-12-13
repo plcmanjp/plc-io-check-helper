@@ -4,7 +4,7 @@
 
 **Check MELSEC PLC I/O and record inspection results from your Android phone.**
 
-PLC Field Notebook (formerly PLC IO Check) helps you inspect I/O, monitor device values and perform engineering calculations in the field. It reads values directly through MC Protocol/SLMP over a network that can reach your PLC.
+PLC Field Notebook (formerly PLC IO Check Helper) helps you inspect I/O, monitor device values and perform engineering calculations in the field. It reads values directly through MC Protocol/SLMP over a network that can reach your PLC.
 
 **[Install from Google Play](https://play.google.com/store/apps/details?id=com.plciocheck.iocheck&hl=en)** | [Product website](https://plcmanjp.github.io/plc-io-check-helper/) | [Report a problem or suggest a feature](https://github.com/plcmanjp/plc-io-check-helper/issues/new/choose)
 

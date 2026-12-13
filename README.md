@@ -4,7 +4,7 @@
 
 **현장에서 스마트폰으로 MELSEC PLC의 입출력을 확인하고, 점검 결과를 기록하세요.**
 
-PLC 업무수첩(구 PLC IO Check)은 Mitsubishi MELSEC PLC의 I/O 점검, 디바이스 모니터링과 현장 계산을 돕는 Android 앱입니다. PLC와 통신할 수 있는 네트워크에서 MC Protocol/SLMP로 값을 직접 읽습니다.
+PLC 업무수첩(구 PLC IO Check Helper)은 Mitsubishi MELSEC PLC의 I/O 점검, 디바이스 모니터링과 현장 계산을 돕는 Android 앱입니다. PLC와 통신할 수 있는 네트워크에서 MC Protocol/SLMP로 값을 직접 읽습니다.
 
 **[Google Play에서 설치](https://play.google.com/store/apps/details?id=com.plciocheck.iocheck&hl=ko)** | [제품 소개](https://plcmanjp.github.io/plc-io-check-helper/) | [문제 신고 및 기능 제안](https://github.com/plcmanjp/plc-io-check-helper/issues/new/choose)
 
